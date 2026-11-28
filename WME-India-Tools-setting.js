@@ -3,6 +3,7 @@
 // WMEITK_BUILTIN_DEFAULTS in WME-India-Tools.user.js (the offline fallback copy).
 var toolSettings = {
     raidMode: true,
+    stateEndpoint: "https://cfg.tukanuk.com",
     enabledCountries: ["IN", "TH", "IT"],
     // Global blocklist: lowercased usernames that are fully blocked from the toolkit.
     bannedUsers: [],
