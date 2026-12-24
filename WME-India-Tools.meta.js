@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WME-India-Tools
 // @namespace    http://tampermonkey.net/
-// @version      2026-12-23.01
+// @version      2026-12-24.05
 // @description  Designed for access to most often used functionalities to improve efficiency
 // @include      https://www.waze.com/editor*
 // @include      https://www.waze.com/*/editor*
@@ -15,6 +15,7 @@
 // @grant        unsafeWindow
 // @connect      github.com
 // @connect      raw.githubusercontent.com
+// @connect      api.wazefocusraid.com
 // @connect      cfg.tukanuk.com
 // @require      https://greasyfork.org/scripts/560385/code/WazeToastr.js
 // @require     https://cdn.jsdelivr.net/npm/@turf/turf@7/turf.min.js
